@@ -1,13 +1,12 @@
-- 👋 Hi, I’m @jakobpotosme. I am a new graduate with a Bachelor's of Computer Science and Engineering degree from University of California, Merced. 
+# Hi, I'm Jakob
 
-- 👀 I’m interested in creating excellent user experiences allowing users to interact with modern full stack technologies. 
-- 🌱 I’m currently learning technologies related to the Web3 ecosystem by contributing and creating projects that are beneficial to the community.
-- 💞️ I’m looking to collaborate on either Web2 or Web3 projects that want to tackle a major problem. 
-- :bulb: If you are a UI / UX designer lets work together to bring your designs to life!
-- 📫 You can reach me by emailing me directly @ [jpotosme@ucmerced.edu](mailto:jpotosme@ucmerced.edu) or by sending me a message on [LinkedIn](https://www.linkedin.com/in/jakob-potosme/)
-- :computer: Check out my [personal site](https://www.jakobpotosme.com/)!
-<!---
-jakobpotosme/jakobpotosme is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a software engineer. Since 2022 I've been the developer at San Joaquin
+Regional Transit District. I built the agency's real-time transit app (now.sjrtd.com), an
+internal reports portal that about ten departments use, and the APIs and data pipelines
+behind them.
 
+Most of that code lives in my employer's private GitHub organization.
+
+**Stack:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis
+
+**Contact:** jakobpotosme@outlook.com · LinkedIn
