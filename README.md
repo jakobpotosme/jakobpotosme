@@ -9,3 +9,4 @@ Most of that code lives in my employer's private GitHub organization.
 
 **Stack:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis
 
+**Site:** [jakobpotosme.com](https://jakobpotosme.com)
